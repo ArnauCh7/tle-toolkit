@@ -81,4 +81,5 @@ The emphasis is on modular design, reliable data handling, testing and making th
 
 ## License
 
-License to be determined.
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
