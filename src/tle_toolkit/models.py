@@ -39,3 +39,16 @@ class TLERecord:
     #Original input
     raw_line1: str
     raw_line2: str 
+
+@dataclass
+class OrbitSummary:
+    """Approximate orbit characteristics (two-body)."""
+    sat_num: int
+    period_s: float             # [s]
+    semi_major_axis_km: float   # [km]
+    eccentricity: float         # [-]
+    inclination_deg: float      # [deg]
+    perigee_radius_km: float    # [km], from Earth's centre
+    apogee_radius_km: float     # [km], from Earth's centre
+    perigee_altitude_km: float  # [km], above Earth's mean radius
+    apogee_altitude_km: float   # [km], above Earth's mean radius
