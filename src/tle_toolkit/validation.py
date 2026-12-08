@@ -11,7 +11,7 @@ NUMBERS = "0123456789"
 LINE1_PATTERN = re.compile(
     r"1 "                              # line number
     r"[0-9]{5}[UCS] "                  # catalogue number, classification
-    r"[0-9]{5}[A-Z ]{3} "              # launch year + number, piece
+    r"[0-9 ]{5}[A-Z ]{3} "              # launch year + number, piece
     r"[0-9]{2}[0-9]{3}\.[0-9]{8} "     # epoch year, epoch day
     r"[ +-]\.[0-9]{8} "                # first derivative of mean motion
     r"[ +-][0-9]{5}[+-][0-9] "         # second derivative (assumed decimal)

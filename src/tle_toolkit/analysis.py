@@ -9,18 +9,18 @@ EARTH_RADIUS_KM = 6371 #Earth's mean radius, km
 SECONDS_PER_DAY = 86400
 
 def mean_motion_to_rad_per_s(mean_motion_rev_per_day: float) -> float:
-    ''' Transforms mean motion units to rad/s'''
+    """ Transforms mean motion units to rad/s"""
     return mean_motion_rev_per_day * ((2*math.pi)/SECONDS_PER_DAY)
 
 def semi_major_axis_km(mean_motion_rev_per_day: float) -> float:
-    ''' Calculates semimajor axis (a) in km'''
+    """Calculates semimajor axis (a) in km"""
     n = mean_motion_to_rad_per_s(mean_motion_rev_per_day)
     a = (MU_EARTH_KM3_S2/(n**2))**(1/3)
     return a
 
 def orbital_period_s(mean_motion_rev_per_day: float) -> float:
-    ''' Orbital Period (T) in seconds'''
-    return SECONDS_PER_DAY/mean_motion_to_rad_per_s(mean_motion_rev_per_day)
+    """ Orbital Period (T) in seconds"""
+    return SECONDS_PER_DAY/mean_motion_rev_per_day
 
 def perigee_radius_km(a_km: float, eccentricity: float) -> float:
     return a_km*(1-eccentricity)
