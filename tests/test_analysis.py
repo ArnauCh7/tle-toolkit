@@ -12,8 +12,8 @@ from tle_toolkit.analysis import (
 )
 
 # Reference values worked out independently of the code under test:
-#   1 rev/day            -> 2*pi / 86400 = 7.27220521664e-5 rad/s
-#   period of 1 rev/day  -> exactly 86400 s
+#   1 rev/day -> 2*pi / 86400 = 7.27220521664e-5 rad/s
+#   period of 1 rev/day -> exactly 86400 s
 #   a for a 86400 s orbit -> (mu * (T / 2pi)^2)^(1/3) ~= 42241 km (hand calculation)
 #   ISS 2004 (15.70406856 rev/day) -> T = 86400 / 15.70406856 ~= 5501.76 s, a ~= 6736 km
 

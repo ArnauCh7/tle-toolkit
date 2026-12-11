@@ -1,6 +1,9 @@
 # Orbital Data Toolkit
 
 A Python toolkit for ingesting, validating, parsing and analysing orbital data, starting with Two-Line Element (TLE) sets.
+[![CI](https://github.com/ArnauCh7/tle-toolkit/actions/workflows/tests.yml/badge.svg)](https://github.com/ArnauCh7/tle-toolkit/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/ArnauCh7/tle-toolkit)](LICENSE)
+![Python](https://img.shields.io/badge/Python-%3E%3D3.12-blue)
 
 The project aims to provide a modular foundation for working with satellite orbital data, with future support planned for additional formats and orbital propagation.
 
