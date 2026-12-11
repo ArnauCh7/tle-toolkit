@@ -1,48 +1,60 @@
-# Orbital Data Toolkit
-
-A Python toolkit for ingesting, validating, parsing and analysing orbital data, starting with Two-Line Element (TLE) sets.
 
 [![CI](https://github.com/ArnauCh7/tle-toolkit/actions/workflows/tests.yml/badge.svg)](https://github.com/ArnauCh7/tle-toolkit/actions/workflows/tests.yml)
 
-[![License](https://img.shields.io/github/license/ArnauCh7/tle-toolkit)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ![Python](https://img.shields.io/badge/Python-%3E%3D3.12-blue)
 
-The project aims to provide a modular foundation for working with satellite orbital data, with future support planned for additional formats and orbital propagation.
+# TLE Toolkit
+
+A modular Python library for ingesting, validating, parsing and analysing Two-Line Element (TLE) satellite orbital data.
+
+[![CI](https://github.com/ArnauCh7/tle-toolkit/actions/workflows/tests.yml/badge.svg)](https://github.com/ArnauCh7/tle-toolkit/actions/workflows/tests.yml)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+![Python](https://img.shields.io/badge/Python-%3E%3D3.12-blue)
+
+The project aims to provide a foundation for working with TLE data through modular components, reliable data processing and orbital analysis. Future development will focus on expanding its analytical capabilities and implementing orbital propagation.
 
 ## Current Status
 
-**Version:** 0.1.0 — Early development
+**Version:** 0.2.0 — Early development
 
 Currently implemented:
 - TLE file ingestion, supporting two-line and three-line records.
 - TLE structural validation and checksum verification.
 - TLE field parsing and conversion into structured Python records.
 - Error reporting for malformed records.
-
-Features under development:
-- Automated tests and expanded validation.
+- Modular processing pipeline coordinating ingestion, validation and parsing.
 - Orbital parameter analysis.
 - Satellite filtering.
-- Command-line interface.
 - Data export to CSV and JSON.
+
+Under development:
+- Command-line interface.
+- Expanded test coverage and validation.
 
 ## Planned Features
 
 - SGP4 orbital propagation.
-- Support for additional orbital data formats, including OMM.
-- Retrieval of orbital data from external sources such as CelesTrak.
-- Additional orbital analysis and visualisation capabilities.
+- Additional orbital analysis capabilities.
+- Satellite position and velocity calculations.
+- Improved data retrieval and processing workflows.
+- Orbital data visualisation.
 
 ## Project Structure
 
 ```text
 src/
 └── tle_toolkit/
+    ├── __init__.py
+    ├── __main__.py
     ├── ingestion.py
     ├── validation.py
     ├── parsing.py
     ├── models.py
+    ├── pipeline.py
     ├── analysis.py
     ├── filtering.py
     ├── export.py
@@ -70,7 +82,7 @@ uv sync
 
 ## Usage
 
-The command-line interface is currently under development.
+The library is currently under development. The command-line interface is being implemented.
 
 ## Technologies
 
@@ -78,9 +90,12 @@ The command-line interface is currently under development.
 - uv
 - pytest
 - Git
+- GitHub Actions
 
 ## Development Goals
 
 This project is being developed as a learning and portfolio project focused on aerospace software engineering, orbital mechanics and satellite data processing.
 
-The emphasis is on modular design, reliable data handling, testing and making the underlying orbital mechanics explicit.
+The emphasis is on modular software design, reliable data handling, automated testing and understanding the underlying orbital mechanics.
+
+The initial development scope is intentionally focused on TLE data, providing a solid foundation before considering additional formats or capabilities.
