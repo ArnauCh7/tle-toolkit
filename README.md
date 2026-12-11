@@ -4,7 +4,7 @@ A Python toolkit for ingesting, validating, parsing and analysing orbital data, 
 
 [![CI](https://github.com/ArnauCh7/tle-toolkit/actions/workflows/tests.yml/badge.svg)](https://github.com/ArnauCh7/tle-toolkit/actions/workflows/tests.yml)
 
-[![License](https://img.shields.io/github.com/ArnauCh7/tle-toolkit/blob/master/LICENSE)](LICENSE)
+[![License](https://img.shields.io/github/license/ArnauCh7/tle-toolkit)](LICENSE)
 
 ![Python](https://img.shields.io/badge/Python-%3E%3D3.12-blue)
 
@@ -84,8 +84,3 @@ The command-line interface is currently under development.
 This project is being developed as a learning and portfolio project focused on aerospace software engineering, orbital mechanics and satellite data processing.
 
 The emphasis is on modular design, reliable data handling, testing and making the underlying orbital mechanics explicit.
-
-## License
-
-This project is licensed under the MIT License.
-See the [LICENSE](LICENSE) file for details.
