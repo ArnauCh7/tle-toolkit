@@ -1,10 +1,3 @@
-
-[![CI](https://github.com/ArnauCh7/tle-toolkit/actions/workflows/tests.yml/badge.svg)](https://github.com/ArnauCh7/tle-toolkit/actions/workflows/tests.yml)
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-
-![Python](https://img.shields.io/badge/Python-%3E%3D3.12-blue)
-
 # TLE Toolkit
 
 A modular Python library for ingesting, validating, parsing and analysing Two-Line Element (TLE) satellite orbital data.
