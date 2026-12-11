@@ -4,7 +4,7 @@ A Python toolkit for ingesting, validating, parsing and analysing orbital data, 
 
 [![CI](https://github.com/ArnauCh7/tle-toolkit/actions/workflows/tests.yml/badge.svg)](https://github.com/ArnauCh7/tle-toolkit/actions/workflows/tests.yml)
 
-[![License](https://img.shields.io/github/license/ArnauCh7/tle-toolkit)](LICENSE)
+[![License](https://img.shields.io/github.com/ArnauCh7/tle-toolkit/blob/master/LICENSE)](LICENSE)
 
 ![Python](https://img.shields.io/badge/Python-%3E%3D3.12-blue)
 
