@@ -59,6 +59,6 @@ def filter_records(
         if max_mean_motion is not None and record.mean_motion > max_mean_motion:
             continue
 
-        result.append()
+        result.append(record)
 
     return result
