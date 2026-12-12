@@ -23,10 +23,7 @@ Currently implemented:
 - Orbital parameter analysis.
 - Satellite filtering.
 - Data export to CSV and JSON.
-
-Under development:
-- Command-line interface.
-- Expanded test coverage and validation.
+- CLI interface
 
 ## Planned Features
 
